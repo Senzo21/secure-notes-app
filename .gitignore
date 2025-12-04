@@ -1,0 +1,8 @@
+node_modules/ 
+.expo/ 
+.expo-shared/ 
+dist/ 
+build/ 
+.vercel/ 
+.parcel-cache/ 
+npm-debug.log 
